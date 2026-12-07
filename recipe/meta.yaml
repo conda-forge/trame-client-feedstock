@@ -1,5 +1,5 @@
 {% set name = "trame-client" %}
-{% set version = "4.1.4" %}
+{% set version = "4.1.5" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/{{ name.replace('-', '_') }}-{{ version }}.tar.gz
-  sha256: d615a6a624a8a4d8911869b25d4fa9c5a39c90a4457a091ae86a9bb33ea8c018
+  sha256: b517758a2ee797922f6805d8482035bbd4d01c90db96b7ee86af8dbac66d8131
 
 build:
   noarch: python
